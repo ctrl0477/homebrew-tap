@@ -1,12 +1,13 @@
 class Yabi < Formula
   desc "Tiling window manager for macOS (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
-  url "https://github.com/ctrl0477/yabi/releases/download/v7.1.29/yabai-v7.1.29.tar.gz"
-  sha256 "93b3b87459859bc6088e634f935af3b023902abef0e7a650debb920bd720c353"
+  url "https://github.com/ctrl0477/yabi/releases/download/v8.0.0/yabai-v8.0.0.tar.gz"
+  sha256 "f7128b4903571caec98ba9faf8a58ee460a134cb7ac6b12cae81e0862bf9bede"
   license "MIT"
   head "https://github.com/ctrl0477/yabi.git", branch: "main"
 
-  depends_on :macos
+  depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   def install
     system "make", "install" if build.head?
