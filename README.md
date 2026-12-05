@@ -16,4 +16,4 @@ brew install ctrl0477/tap/<formula>
 
 ## Formulae
 
-- `yabi` — Tiling window manager for macOS (fork of [yabai](https://github.com/asmvik/yabai)): `brew install ctrl0477/tap/yabi`
+- `yabi` — Streamlined tiling window manager for Apple Silicon Macs (macOS 15+, fork of [yabai](https://github.com/asmvik/yabai)): `brew install ctrl0477/tap/yabi`

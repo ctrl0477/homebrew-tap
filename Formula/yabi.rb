@@ -1,5 +1,5 @@
 class Yabi < Formula
-  desc "Tiling window manager for macOS (fork of yabai)"
+  desc "Streamlined tiling window manager for Apple Silicon Macs (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
   url "https://github.com/ctrl0477/yabi/releases/download/v8.0.0/yabai-v8.0.0.tar.gz"
   sha256 "f7128b4903571caec98ba9faf8a58ee460a134cb7ac6b12cae81e0862bf9bede"
@@ -18,7 +18,7 @@ class Yabi < Formula
 
   def caveats
     <<~EOS
-      yabi installs the `yabai` binary as a drop-in replacement for upstream yabai.
+      yabi installs the `yabai` binary and CLI (Apple Silicon, macOS 15+).
 
       To start yabai as a launchd service:
         yabai --start-service
