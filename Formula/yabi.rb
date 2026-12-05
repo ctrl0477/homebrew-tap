@@ -1,8 +1,8 @@
 class Yabi < Formula
   desc "Streamlined tiling window manager for Apple Silicon Macs (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
-  url "https://github.com/ctrl0477/yabi/releases/download/v10.0.0/yabai-v10.0.0.tar.gz"
-  sha256 "3e078acebdfba8a259fc6aa0a3596e3b1fd9e58d4eff799e776b59f0178cc281"
+  url "https://github.com/ctrl0477/yabi/releases/download/v10.0.1/yabi-v10.0.1.tar.gz"
+  sha256 "404c55c5f29e7c60ffb125b921bf7e54756751f9bc973f752b437cda0ae062fd"
   license "MIT"
   head "https://github.com/ctrl0477/yabi.git", branch: "main"
 
@@ -12,24 +12,22 @@ class Yabi < Formula
   def install
     system "make", "install" if build.head?
 
-    bin.install "bin/yabai"
-    man1.install "doc/yabai.1"
+    bin.install "bin/yabi"
+    man1.install "doc/yabi.1"
   end
 
   def caveats
     <<~EOS
-      yabi installs the `yabai` binary and CLI (Apple Silicon, macOS 15+).
-
-      To start yabai as a launchd service:
-        yabai --start-service
+      To start yabi as a launchd service:
+        yabi --start-service
 
       Logs are written to:
-        /tmp/yabai_$USER.out.log
-        /tmp/yabai_$USER.err.log
+        /tmp/yabi_$USER.out.log
+        /tmp/yabi_$USER.err.log
     EOS
   end
 
   test do
-    assert_match "yabai-v", shell_output("#{bin}/yabai --version")
+    assert_match "yabi-v", shell_output("#{bin}/yabi --version")
   end
 end
