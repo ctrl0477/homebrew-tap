@@ -1,8 +1,8 @@
 class Yabi < Formula
   desc "Tiling window manager for macOS (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
-  url "https://github.com/ctrl0477/yabi/releases/download/v7.1.28/yabai-v7.1.28.tar.gz"
-  sha256 "c3013a7e352e865384a2a034417cd659e0decd9a26210fa0c28029b6dd42c34b"
+  url "https://github.com/ctrl0477/yabi/releases/download/v7.1.29/yabai-v7.1.29.tar.gz"
+  sha256 "93b3b87459859bc6088e634f935af3b023902abef0e7a650debb920bd720c353"
   license "MIT"
   head "https://github.com/ctrl0477/yabi.git", branch: "main"
 
