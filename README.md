@@ -1,0 +1,15 @@
+# Homebrew Tap
+
+Homebrew formulae for [ctrl0477](https://github.com/ctrl0477).
+
+## Usage
+
+```bash
+brew tap ctrl0477/tap
+```
+
+Or install a formula directly:
+
+```bash
+brew install ctrl0477/tap/<formula>
+```
