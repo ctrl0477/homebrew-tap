@@ -1,8 +1,8 @@
 class Yabi < Formula
   desc "Streamlined tiling window manager for Apple Silicon Macs (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
-  url "https://github.com/ctrl0477/yabi/releases/download/v9.0.0/yabai-v9.0.0.tar.gz"
-  sha256 "896113b8d551523352e112691c00802b8c55b4a2024b63b0045eb0137c48dcde"
+  url "https://github.com/ctrl0477/yabi/releases/download/v10.0.0/yabai-v10.0.0.tar.gz"
+  sha256 "3e078acebdfba8a259fc6aa0a3596e3b1fd9e58d4eff799e776b59f0178cc281"
   license "MIT"
   head "https://github.com/ctrl0477/yabi.git", branch: "main"
 
@@ -26,9 +26,6 @@ class Yabi < Formula
       Logs are written to:
         /tmp/yabai_$USER.out.log
         /tmp/yabai_$USER.err.log
-
-      If you use the scripting addition, remember to update your sudoers file:
-        sudo visudo -f /private/etc/sudoers.d/yabai
     EOS
   end
 
