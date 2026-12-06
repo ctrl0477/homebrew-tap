@@ -1,8 +1,8 @@
 class Yabi < Formula
   desc "Streamlined tiling window manager for Apple Silicon Macs (fork of yabai)"
   homepage "https://github.com/ctrl0477/yabi"
-  url "https://github.com/ctrl0477/yabi/releases/download/v10.1.0/yabi-v10.1.0.tar.gz"
-  sha256 "ceb9776e4a62e187da4b336f7170a31b22524d124540bb32d3d777ed67f2d37b"
+  url "https://github.com/ctrl0477/yabi/releases/download/v10.2.0/yabi-v10.2.0.tar.gz"
+  sha256 "7e66e6f791888e9afa4290dd7cdaeb23d92b0f10a7245da7d028ac580b99459a"
   license "MIT"
   head "https://github.com/ctrl0477/yabi.git", branch: "main"
 
