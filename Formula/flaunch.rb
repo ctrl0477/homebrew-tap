@@ -1,8 +1,8 @@
 class Flaunch < Formula
   desc "Lightweight macOS CLI for toggling any app as a floating Quake-style window"
   homepage "https://github.com/ctrl0477/flaunch"
-  url "https://github.com/ctrl0477/flaunch/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "b63182981bab58b48a66cee624d9939c05fdcfbdbc10e44a8fe81c2aa4ea69e6"
+  url "https://github.com/ctrl0477/flaunch/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "e8a3b26166017d4712625ed99cf1da901f4ddcd3cc98d01a938ec0b0977c3b51"
   head "https://github.com/ctrl0477/flaunch.git", branch: "main"
 
   depends_on :macos
