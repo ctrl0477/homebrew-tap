@@ -17,3 +17,7 @@ brew install ctrl0477/tap/<formula>
 ## Formulae
 
 - `yabi` — Streamlined tiling window manager for Apple Silicon Macs (macOS 15+, fork of [yabai](https://github.com/asmvik/yabai)): `brew install ctrl0477/tap/yabi`
+
+## Casks
+
+- `cc-writer` — Distraction-free, Vim-first Markdown writing app for Apple Silicon macOS: `brew install --cask ctrl0477/tap/cc-writer`
