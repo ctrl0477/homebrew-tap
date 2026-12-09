@@ -12,6 +12,13 @@ cask "cc-writer" do
 
   app "CC Writer.app"
 
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/CC Writer.app"]
+    system_command "/usr/bin/codesign",
+                   args: ["--force", "--deep", "--sign", "-", "#{appdir}/CC Writer.app"]
+  end
+
   zap trash: [
     "~/Library/Application Support/cc-writer",
     "~/Library/Preferences/com.ccwriter.app.plist",
