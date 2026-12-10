@@ -4,7 +4,7 @@ cask "cc-writer" do
 
   url "https://github.com/ctrl0477/cc-writer/releases/download/v#{version}/CC-Writer-#{version}-arm64.zip"
   name "CC Writer"
-  desc "Distraction-free, Vim-first Markdown writing app for Apple Silicon macOS"
+  desc "Distraction-free, Vim-first Markdown writing app"
   homepage "https://github.com/ctrl0477/cc-writer"
 
   depends_on arch: :arm64
