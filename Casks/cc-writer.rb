@@ -1,6 +1,6 @@
 cask "cc-writer" do
-  version "0.1.2"
-  sha256 "71654542fff5629af5ab0c3255771de52e88d0ea53378546e4264322f7f7de10"
+  version "0.1.3"
+  sha256 "4823e89ccc73b4d46f93c724b1927d6b2aa995f9988c66147d25e415e2633002"
 
   url "https://github.com/ctrl0477/cc-writer/releases/download/v#{version}/CC-Writer-#{version}-arm64.zip"
   name "CC Writer"
