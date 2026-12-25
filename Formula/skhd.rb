@@ -1,8 +1,8 @@
 class Skhd < Formula
   desc "Simple hotkey daemon for macOS (fork of skhd for macOS 27.3+)"
   homepage "https://github.com/ctrl0477/skhd"
-  url "https://github.com/ctrl0477/skhd/releases/download/v0.3.10/skhd-v0.3.10.tar.gz"
-  sha256 "1b8fc6ac3a8f050b451016e99802995181863017355f5c10da0fcfde7a13f078"
+  url "https://github.com/ctrl0477/skhd/releases/download/v0.3.11/skhd-v0.3.11.tar.gz"
+  sha256 "afc82d92b83ebd040bae1f181aed444fd40980664a5954653c590537e252c7f3"
   license "MIT"
   head "https://github.com/ctrl0477/skhd.git", branch: "main"
 
