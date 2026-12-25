@@ -16,6 +16,7 @@ brew install ctrl0477/tap/<formula>
 
 ## Formulae
 
+- `skhd` — Simple hotkey daemon for Apple Silicon Macs (macOS 15+, fork of [skhd](https://github.com/asmvik/skhd)): `brew install ctrl0477/tap/skhd`
 - `yabi` — Streamlined tiling window manager for Apple Silicon Macs (macOS 15+, fork of [yabai](https://github.com/asmvik/yabai)): `brew install ctrl0477/tap/yabi`
 
 ## Casks
